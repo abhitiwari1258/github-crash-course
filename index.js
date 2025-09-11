@@ -15,3 +15,4 @@ function calci(a,b){
 calci()
 
 //  commiting this 
+// git blame index.js  -> it show all changes with time and by whom
