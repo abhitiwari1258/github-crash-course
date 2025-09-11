@@ -8,4 +8,10 @@ let fun = function(){
 }
 fun()
 
+function calci(a,b){
+    return a+b;
+}
+
+calci()
+
 //  commiting this 
